@@ -12,7 +12,6 @@ with a knack for optimizing resources and improving operational processes in air
 
 
 
-[![Portfolio](https://img.shields.io/badge/+-Portfolio-brightgreen?style=for-the-badge)](https://flpmarin.github.io/portfolio/)
 
 
 <!-- Languages and Markup -->
